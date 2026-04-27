@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Memory Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Memory Match</h1>
+
+  <div class="controls">
+    <select id="difficulty">
+      <option value="4">Easy (4x4)</option>
+      <option value="6">Medium (6x6)</option>
+      <option value="8">Hard (8x8)</option>
+    </select>
+    <button onclick="startGame()">Start</button>
+  </div>
+
+  <div class="stats">
+    <span id="moves">Moves: 0</span>
+    <span id="time">Time: 0s</span>
+    <span id="best">Best: --</span>
+  </div>
+
+  <div id="game"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
